@@ -34,6 +34,7 @@
 > 📝 [11. 프로젝트 의의](https://github.com/KartTrack-lap/Kartrider-game-analysis/wiki/11.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9D%98%EC%9D%98)
 <br></br> 
   
+<br></br>
 ## 03 매뉴얼
 - 프로젝트에 사용된 DB 구성 및 디렉토리 설명이 궁금하시다면 아래의 문서를 참고해 주세요.
 > 📝 [12. ERD](https://github.com/KartTrack-lap/Kartrider-game-analysis/wiki/12.-ERD)  

@@ -1,6 +1,6 @@
 # 🚗🚕🚙 카트타고 출근 Wiki
   
-## 01 소개
+## 1. 소개
 > 유저가 선호하는 트랙을 만들기 위해서는 어떤 특성을 고려해야할까요?
   
 카트타고 출근팀의 Kartrider-game-anlysis는 신규 트랙 디자인을 고민하는 카트라이더 트랙 디자이너를 위해 유저가 선호하는 트랙의 특징을 분석하는 프로젝트입니다. 
@@ -10,7 +10,7 @@
   
 <br></br> 
   
-## 02 목차
+## 2. 목차
 - 우리의 프로젝트가 궁금하시다면 아래의 문서를 참고해 주세요.
 #### 💡 PART 01. 문제 상황 및 가설 설정  
 > 📝 [01. 프로젝트 기획](https://github.com/KartTrack-lap/Kartrider-game-analysis/wiki/01.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)  
@@ -35,7 +35,7 @@
 <br></br> 
   
 <br></br>
-## 03 매뉴얼
+## 3. 매뉴얼
 - 프로젝트에 사용된 DB 구성 및 디렉토리 설명이 궁금하시다면 아래의 문서를 참고해 주세요.
 > 📝 [12. ERD](https://github.com/KartTrack-lap/Kartrider-game-analysis/wiki/12.-ERD)  
 > 📝 [13. Github 디렉토리 설명](https://github.com/KartTrack-lap/Kartrider-game-analysis/wiki/13.-Github-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EB%AA%85)  

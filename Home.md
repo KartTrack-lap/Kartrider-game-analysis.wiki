@@ -6,7 +6,7 @@
 카트타고 출근팀의 Kartrider-game-anlysis는 신규 트랙 디자인을 고민하는 카트라이더 트랙 디자이너를 위해 유저가 선호하는 트랙의 특징을 분석하는 프로젝트입니다. 
 <br></br> 분석 결과를 바탕으로 트랙 계산기를 제안합니다.
   
-[팀 소개](https://github.com/KartTrack-lap/Kartrider-game-analysis/wiki/%EC%B9%B4%ED%8A%B8%ED%83%80%EA%B3%A0-%EC%B6%9C%EA%B7%BC-%ED%8C%80-%EC%86%8C%EA%B0%9C) | [발표 자료](https://www.slideshare.net/HoeJeongJang/ss-254512780) | [트랙 계산기](https://track-calculator.bubbleapps.io/version-test/calculator)
+[팀 소개](https://github.com/KartTrack-lap/Kartrider-game-analysis/wiki/%EC%B9%B4%ED%8A%B8%ED%83%80%EA%B3%A0-%EC%B6%9C%EA%B7%BC-%ED%8C%80-%EC%86%8C%EA%B0%9C) | [발표 자료](https://www.slideshare.net/HoeJeongJang/ss-254536388/HoeJeongJang/ss-254536388) | [트랙 계산기 바로가기](https://track-calculator.bubbleapps.io/version-test/calculator)
   
 <br></br> 
   

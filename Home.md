@@ -39,3 +39,4 @@
 - 프로젝트에 사용된 DB 구성 및 디렉토리 설명이 궁금하시다면 아래의 문서를 참고해 주세요.
 > 📝 [12. ERD](https://github.com/KartTrack-lap/Kartrider-game-analysis/wiki/12.-ERD)  
 > 📝 [13. Github 디렉토리 설명](https://github.com/KartTrack-lap/Kartrider-game-analysis/wiki/13.-Github-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EB%AA%85)  
+> 📝 [14. DB 네이밍 컨벤션 그라운드룰](https://github.com/KartTrack-lap/Kartrider-game-analysis/wiki/14.-DB-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
